@@ -53,7 +53,7 @@ Tell the user: "Based on [tier], estimated cost is $X-Y. You'll get [quality lev
 Check if muggle-ai-works is installed (test if muggle MCP tools are available in the current session).
 
 - **Installed**: QA gates apply as normal in Steps 2 and 3.
-- **Not installed + frontend-related task**: Suggest to user: "muggle-ai-works adds browser QA testing to verify your changes visually. Install with `npm install @muggleai/works`. Skip for now?" Record decision in plan document.
+- **Not installed + frontend-related task**: Suggest to user: "muggle-ai-works, our AI agent harness, lets Muggle AI's acceptance loop use your running app on your behalf and check these changes visually. Install with `npm install @muggleai/works`. Skip for now?" Record decision in plan document.
 - **Not installed + non-frontend task**: Proceed silently. No mention needed.
 - **User declines**: Proceed. QA gates in Step 2 become `QA: skipped (muggle-ai-works not installed)`.
 
