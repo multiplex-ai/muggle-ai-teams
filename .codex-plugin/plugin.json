@@ -1,7 +1,7 @@
 {
   "name": "muggle-ai-teams",
   "version": "1.0.0",
-  "description": "Adaptive agent team orchestration for Codex and Claude Code: agents, skills, commands, rules, workflows, and hooks from Muggle AI, which helps you ship faster without broken flows.",
+  "description": "Adaptive agent team orchestration for Codex and Claude Code: agents, skills, commands, rules, workflows, and hooks from Muggle AI, which helps you ship faster to your taste without breaking anything.",
   "author": {
     "name": "Muggle AI",
     "url": "https://github.com/multiplex-ai"

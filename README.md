@@ -6,7 +6,7 @@ Code, content, design, planning — the workflow researches, designs, builds, te
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Part of the [Muggle AI](https://www.muggle-ai.com) open-source ecosystem. Muggle AI helps you ship faster without broken flows.
+Part of the [Muggle AI](https://www.muggle-ai.com) open-source ecosystem. Muggle AI helps you ship faster to your taste without breaking anything.
 
 ---
 
@@ -435,7 +435,7 @@ muggle-ai-teams builds on excellent open-source work:
 
 ## About
 
-Muggle AI (muggle-ai.com) helps you **ship faster without broken flows**. We make an acceptance loop that uses your product on your behalf and holds your AI accountable for anything wrong, so you only review finished work. Your taste profile gets applied to every project, agent and platform. Our own team went from **3 to 37 merged pull requests a day** with Muggle Works, our AI agent harness.
+Muggle AI (muggle-ai.com) helps you **ship faster to your taste without breaking anything**. We make an acceptance loop that uses your product on your behalf and holds your AI accountable for anything wrong, so you only review finished work. Your taste profile gets applied to every project, agent and platform. Our own team went from **3 to 37 merged pull requests a day** with Muggle Works, our AI agent harness.
 
 Both muggle-ai-teams and [muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works) were created and refined while building Muggle AI — a multi-service platform spanning 6 sub-projects with frontend, backend, MCP servers, Electron apps, and documentation.
 
