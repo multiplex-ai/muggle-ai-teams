@@ -85,7 +85,7 @@ Quick reference for error recovery, agent/skill lookup, and maintenance.
 
 ## Per-Slice QA via muggle-ai-works
 
-Step 2 Gate 4 integrates Muggle AI **browser-based** QA testing. Tools:
+Step 2 Gate 4 runs Muggle AI's acceptance loop, which uses your running app in a real browser on your behalf. Tools:
 - `muggle-remote-test-case-create` — create test case from instruction
 - `muggle-local-execute-test-generation` — execute against localhost
 - `muggle-local-run-result-get` — get pass/fail + screenshots

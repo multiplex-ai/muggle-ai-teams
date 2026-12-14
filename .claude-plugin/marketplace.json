@@ -5,7 +5,7 @@
     "email": "team@muggle-ai.com"
   },
   "metadata": {
-    "description": "Adaptive agent team orchestration — agents, skills, commands, workflows, and hooks for the Muggle AI QA platform",
+    "description": "Adaptive agent team orchestration — agents, skills, commands, workflows, and hooks from Muggle AI, which helps you ship faster to your taste without breaking anything",
     "version": "1.0.0"
   },
   "plugins": [
