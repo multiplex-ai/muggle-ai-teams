@@ -6,7 +6,7 @@ Code, content, design, planning — the workflow researches, designs, builds, te
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Part of the [Muggle AI](https://www.muggletest.com) open-source ecosystem. Built while developing [MuggleTest](https://www.muggletest.com) — an AI-powered QA testing platform.
+Part of the [Muggle AI](https://www.muggle-ai.com) open-source ecosystem. Muggle AI helps you ship faster to your taste without breaking anything.
 
 ---
 
@@ -33,7 +33,7 @@ Works for any task:
 - "Build an investor pitch deck" — non-coding
 - "Plan a product launch" — strategy
 
-Battle-tested building [MuggleTest](https://www.muggletest.com) — an [AI-powered QA testing platform](https://www.muggletest.com) — across 6 production services.
+Battle-tested building [Muggle AI](https://www.muggle-ai.com) across 6 production services.
 
 ---
 
@@ -120,11 +120,11 @@ The workflow triages complexity, recommends a tier, and waits for your confirmat
 
 **Plan** — breaks the work into slices, each with files to touch, test instructions, and completion criteria. Independent slices run in parallel.
 
-**Build** — test-driven development with per-slice QA. Each slice follows TDD (test first, then implement). After each slice passes locally, it's tested against your running app via [muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works).
+**Build** — test-driven development with per-slice QA. Each slice follows TDD (test first, then implement). After each slice passes locally, Muggle AI's acceptance loop uses your running app on your behalf via [muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works).
 
 **Verify + Review** — quality gates and 3-pass code review. Typecheck, lint, full test suite, then code review covering quality, compliance, and contracts. Findings are fixed before proceeding.
 
-**Ship** — PR created with description and test plan. QA results are published and linked in the PR.
+**Ship** — PR created with description and test plan. Acceptance results are published and linked in the PR.
 
 **Learn** — extracts behavioral corrections from the session and writes them to the appropriate rules file so the same issue does not recur.
 </details>
@@ -298,13 +298,13 @@ When you correct behavior during a session, the learning system extracts the cor
 
 ---
 
-## QA integration and ecosystem
+## Acceptance loop and ecosystem
 
-When [muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works) is installed, the workflow integrates automated QA testing at every stage:
+When [muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works) is installed, the workflow runs Muggle AI's acceptance loop at every stage:
 
-- **Per-slice QA** — each implementation slice is tested against your running app before committing
+- **Per-slice QA gate** — the acceptance loop uses your running app on your behalf for each implementation slice before committing
 - **Regression sweep** (Full tier) — after all slices, replay all project test scripts to catch cross-slice interaction bugs
-- **Publish results** — QA results are published to Muggle AI cloud and linked in the PR description
+- **Publish results** — acceptance results are published to Muggle AI cloud and linked in the PR description
 
 Install: `npm install @muggleai/works`
 
@@ -313,11 +313,11 @@ Install: `npm install @muggleai/works`
 | Package | Purpose | Install |
 |---------|---------|---------|
 | **muggle-ai-teams** (this repo) | AI agent orchestration, workflow, skills, rules | `npm install @muggleai/teams` |
-| **[muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works)** | QA testing MCP server and autonomous dev pipeline | `npm install @muggleai/works` |
+| **[muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works)** | Muggle Works, our AI agent harness: an open-source harness for coding agents | `npm install @muggleai/works` |
 
-muggle-ai-teams handles *how work gets done* (design → implement → review → deliver). muggle-ai-works handles *QA verification* (test generation, browser replay, cloud results). Together, they form a complete `ai agent orchestration` workflow with built-in quality assurance.
+muggle-ai-teams handles *how work gets done* (design → implement → review → deliver). muggle-ai-works connects it to the acceptance loop (browser replay, cloud results), so you only review finished work. Together, they form a complete `ai agent orchestration` workflow.
 
-Want QA testing without managing any of this? Try [MuggleTest](https://www.muggletest.com) — no setup, no agents, no configuration required.
+Want the acceptance loop without managing any of this? Try [Muggle AI](https://www.muggle-ai.com) — no setup, no agents, no configuration required.
 
 ---
 
@@ -340,7 +340,7 @@ Want QA testing without managing any of this? Try [MuggleTest](https://www.muggl
 |-----------|------------|-------|--------|--------|
 | Read workflow step files | Yes | Yes | Yes | Yes |
 | Agent tool (parallel specialists) | Yes | Yes, `spawn_agent` | No | No |
-| MCP (muggle-ai-works QA) | Yes | Yes | Yes | Varies |
+| MCP (muggle-ai-works) | Yes | Yes | Yes | Varies |
 | Skills / Commands | Yes | Yes, commands as skills | Partial | No |
 | Task tracking | Yes | Opt-in, `update_plan` | No | No |
 | Hooks (auto-format, typecheck) | Yes | Yes, once trusted | No | No |
@@ -435,9 +435,9 @@ muggle-ai-teams builds on excellent open-source work:
 
 ## About
 
-Built by the team behind [MuggleTest](https://www.muggletest.com) — an AI-powered QA testing platform that makes software testing accessible to every team, no coding required.
+Muggle AI (muggle-ai.com) helps you **ship faster to your taste without breaking anything**. We make an acceptance loop that uses your product on your behalf and holds your AI accountable for anything wrong, so you only review finished work. Your taste profile gets applied to every project, agent and platform. Our own team went from **3 to 37 merged pull requests a day** with Muggle Works, our AI agent harness.
 
-Both muggle-ai-teams and [muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works) were created and refined while building MuggleTest — a multi-service platform spanning 6 sub-projects with frontend, backend, MCP servers, Electron apps, and documentation.
+Both muggle-ai-teams and [muggle-ai-works](https://github.com/multiplex-ai/muggle-ai-works) were created and refined while building Muggle AI — a multi-service platform spanning 6 sub-projects with frontend, backend, MCP servers, Electron apps, and documentation.
 
 <details>
 <summary>Version history</summary>

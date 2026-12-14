@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 muggle-ai-teams is a Claude Code and Codex plugin — an agent orchestration framework composed of markdown definitions (agents, skills, commands, rules, workflow steps) and JavaScript hooks. There is no application code and no build step. The deliverable is the markdown and JS files themselves, plus the Codex files generated from them (see [Codex](#codex)); `npm test` holds both hosts to them.
 
-Published as `@muggleai/teams` on npm. Part of the Muggle AI open-source ecosystem alongside `muggle-ai-works` (QA testing MCP server).
+Published as `@muggleai/teams` on npm. Part of the Muggle AI open-source ecosystem alongside `muggle-ai-works` (Muggle Works, our AI agent harness). Muggle AI helps you ship faster to your taste without breaking anything.
 
 ## Installation & Setup
 
