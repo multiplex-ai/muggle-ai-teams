@@ -17,6 +17,8 @@ Located in `~/.claude/agents/`:
 | doc-updater | Documentation maintenance | haiku |
 | docs-lookup | Live library docs via Context7 | haiku |
 | harness-optimizer | Agent harness configuration tuning | sonnet |
+| oncall-investigator | Verdict for one on-call incident | opus |
+| oncall-fixer | One muggle-do fix cycle for an on-call incident | opus |
 
 Language-specific agents (use when working in that language):
 cpp-reviewer, cpp-build-resolver, go-reviewer, go-build-resolver, java-reviewer, java-build-resolver, kotlin-reviewer, kotlin-build-resolver, python-reviewer, rust-reviewer, rust-build-resolver

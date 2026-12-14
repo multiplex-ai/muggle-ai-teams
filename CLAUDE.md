@@ -32,7 +32,7 @@ Codex installs it as a plugin instead: `codex plugin marketplace add multiplex-a
 
 ```
 muggle-ai-teams/          ← source of truth
-  agents/                 ← 29 agent definitions (.md)
+  agents/                 ← 31 agent definitions (.md)
   commands/               ← 55 slash command definitions (.md)
   skills/                 ← 174 skill directories
   rules/                  ← 17 domain rule files (.md)

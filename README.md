@@ -161,7 +161,7 @@ The workflow triages complexity, recommends a tier, and waits for your confirmat
 |---|---|---|---|---|
 | **Focus** | End-to-end workflow with cost tiers | Development workflow skills | Agent harness optimization | Context engineering |
 | **Core idea** | Describe task → approved design → autonomous delivery | Composable skills enforcing systematic dev process | Performance system with instincts, learning, and security | Fresh context per task to prevent quality degradation |
-| **Agents** | 29 specialized roles with scope-first routing | Skill-based (no standalone agents) | 28 subagents | Multi-agent orchestration via waves |
+| **Agents** | 31 specialized roles with scope-first routing | Skill-based (no standalone agents) | 28 subagents | Multi-agent orchestration via waves |
 | **Skills** | 174 (merged + deduplicated) | ~15 core workflow skills | 116+ | Embedded in prompts |
 | **Rules** | 17 domain-split files, loaded on demand | Via skill enforcement | Multi-language rule sets | XML-structured prompts |
 | **Learning system** | Behavioral corrections graduate to always-loaded rules | N/A | Instinct-based with confidence scoring | N/A |
@@ -186,7 +186,7 @@ muggle-ai-teams does not replace these projects — it builds on them. We merged
 The workflow coordinates specialist `claude code agents`, enforces quality gates automatically, and learns from your corrections over time. Every session improves the next one.
 
 <details>
-<summary>Agents (29 specialized roles)</summary>
+<summary>Agents (31 specialized roles)</summary>
 
 | Category | Agents |
 |----------|--------|
@@ -195,7 +195,7 @@ The workflow coordinates specialist `claude code agents`, enforces quality gates
 | **Quality** | `reviewer`, `ux-reviewer`, `security-reviewer`, `tdd-guide`, `e2e-runner` |
 | **Build & maintenance** | `build-error-resolver`, `refactor-cleaner`, `doc-updater`, `docs-lookup` |
 | **Language-specific** | `cpp-reviewer`, `go-reviewer`, `java-reviewer`, `kotlin-reviewer`, `python-reviewer`, `rust-reviewer` + matching build-resolvers |
-| **Operations** | `loop-operator`, `harness-optimizer`, `database-reviewer` |
+| **Operations** | `loop-operator`, `harness-optimizer`, `database-reviewer`, `oncall-investigator`, `oncall-fixer` |
 
 </details>
 

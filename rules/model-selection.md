@@ -6,6 +6,7 @@
 - Code review — 3-pass reviewer
 - Planning and research phases (planner agent)
 - UX review (ux-reviewer agent)
+- On-call investigation and fixing (oncall-investigator, oncall-fixer agents)
 - Orchestrator context (always Opus — coordinates workflow)
 
 **Sonnet** — Implementation and execution:
